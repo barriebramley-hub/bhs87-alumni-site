@@ -8,9 +8,12 @@ hero: /images/uploads/ride-joburg.jpg
 sample: true
 ---
 
-Two of BHS 1987’s funnest humans will once again be erecting their pop-up Pavillion on Sunday, 22 November 2026 from 5:30 am. There's no better place to watch and thoroughly enjoy RIDE JOBURG. 
+Two of BHS 1987’s funnest humans will once again be erecting their pop-up Pavillion on Sunday, 22 November 2026 from 6:00 am. There's no better place to watch and thoroughly enjoy RIDE JOBURG. 
 
 The Peterkin / Letcher Ride Joburg pop-up Supporter’s Pavillion is open to all BHS 1987 Foundation members (feel free to bring family and friends). 
+
+**IMPORTANT TIMING NOTE:**
+*The start this year is in Kyalami, so **we’re expecting the last riders to pass the pop-up by around 09:30**. Please include that info in your planning. Get it wrong and you'll miss all the fun and action (and Rich's ghastly music)*
 
 [**Sloane Butchery & Deli**](https://www.sloanesbutchery.co.za/) are bringing the boerie rolls and bacon and egg rolls, if you're early enough. There's also Rich’s sketchy music, great peeps, awesome vibes, VIP access to Anthony Pools Bakuzi, and your own choice of drinks (because it is bring your own - so come with Uber or Bolt). The day kicks off from 05:30 am until around noon (so come with Uber or Bolt).
 
