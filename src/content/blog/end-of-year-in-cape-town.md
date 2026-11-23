@@ -1,7 +1,7 @@
 ---
 title: "Sun, Sandy Bay and Brunch: The Class of ‘87 in Cape Town"
 date: 2026-11-08
-category: Happenings
+category: Memories
 excerpt: "A Sandy Bay hike (fully clothed, we promise), brunch with friends from the Winelands, and a perfect Cape Town Sunday for the Class of ‘87."
 author: Jeanine van Zyl
 hero: /images/uploads/cape-town-social-2026.jpg
