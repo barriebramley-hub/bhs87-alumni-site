@@ -1,0 +1,44 @@
+---
+// Reunion 2027 intention form. Netlify Forms collects it (form name below), emailed via the
+// notification set in the Netlify UI. Shown only on the reunion-2027 post (see src/pages/blog/[slug].astro).
+// String.raw keeps the backslashes: Astro strips them from plain attribute strings, and browsers
+// compile `pattern` strictly (the v flag), so ( ) and - must be escaped inside the brackets.
+const phonePattern = String.raw`[0-9 +\(\)\-]{9,20}`;
+---
+<section class="bb-intent" aria-labelledby="intent-title">
+  <h2 id="intent-title" class="bb-intent-title">Are you coming?</h2>
+  <p class="bb-intent-lead">A rough intention is plenty. Nothing is booked and nobody is held to it.</p>
+
+  <form class="bb-form" name="reunion-2027-intention" method="POST" action="/reunion-2027/thanks" data-netlify="true" netlify-honeypot="bot-field">
+    <input type="hidden" name="form-name" value="reunion-2027-intention" />
+    <p class="bb-hidden"><label>Don't fill this in: <input name="bot-field" /></label></p>
+
+    <div class="bb-form-row">
+      <label class="bb-field-block"><span class="bb-label bb-label--ink">First name</span><input class="bb-input" name="first-name" autocomplete="given-name" required /></label>
+      <label class="bb-field-block"><span class="bb-label bb-label--ink">Last name</span><input class="bb-input" name="last-name" autocomplete="family-name" required /></label>
+    </div>
+
+    <label class="bb-field-block">
+      <span class="bb-label bb-label--ink">WhatsApp number</span>
+      <input class="bb-input" type="tel" name="whatsapp" inputmode="tel" autocomplete="tel" pattern={phonePattern} title="Digits only, with the country code if you are overseas" required />
+      <span class="bb-hint">Include the country code if you're overseas, and we'll only use your number with regards Reunion comms.</span>
+    </label>
+
+    <label class="bb-field-block">
+      <span class="bb-label bb-label--ink">How many in your party</span>
+      <input class="bb-input bb-input--short" type="number" name="party-size" min="1" max="20" step="1" value="1" inputmode="numeric" required />
+      <span class="bb-hint">Including you.</span>
+    </label>
+
+    <fieldset class="bb-choiceset">
+      <legend class="bb-label bb-label--ink">Intention to come</legend>
+      <div class="bb-choices">
+        <label class="bb-choice"><input type="radio" name="intention" value="Yes" required /><span>Yes</span></label>
+        <label class="bb-choice"><input type="radio" name="intention" value="Maybe" /><span>Maybe</span></label>
+        <label class="bb-choice"><input type="radio" name="intention" value="No" /><span>No</span></label>
+      </div>
+    </fieldset>
+
+    <div><button type="submit" class="bb-cta">Send it in</button></div>
+  </form>
+</section>
