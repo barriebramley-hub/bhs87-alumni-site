@@ -143,3 +143,21 @@ button.bb-cta { background: none; border: 0; cursor: pointer; font-size: 12px; }
 
 /* ---------- small screens: no sideways scrolling ---------- */
 html, body { overflow-x: clip; }
+
+/* ---------- Reunion 2027 intention form (on the reunion-2027 post) ---------- */
+.bb-intent { margin-top: 48px; padding-top: 34px; border-top: var(--bb-rule-heavy); }
+.bb-intent-title { font-family: var(--bb-font-display); font-weight: 700; font-size: clamp(24px, 3cqw, 30px); line-height: 1.12; letter-spacing: -0.01em; margin: 0; color: var(--bb-text); }
+.bb-intent-lead { margin: 12px 0 0; font-size: 17px; line-height: 1.6; color: var(--bb-text-muted); max-width: 52ch; }
+.bb-form { display: grid; gap: 20px; margin-top: 26px; max-width: 560px; }
+.bb-form-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 20px; }
+.bb-field-block { display: flex; flex-direction: column; gap: 8px; }
+.bb-label--ink { color: var(--bb-text); }
+.bb-hint { font-size: 14px; line-height: 1.5; color: var(--bb-text-muted); }
+.bb-input--short { max-width: 160px; }
+.bb-choiceset { border: 0; margin: 0; padding: 0; min-width: 0; }
+.bb-choiceset legend { padding: 0; margin-bottom: 10px; }
+.bb-choices { display: flex; flex-wrap: wrap; gap: 10px; }
+.bb-choice { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 20px; border: var(--bb-border-control); border-radius: var(--bb-radius-pill); cursor: pointer; font-family: var(--bb-font-ui); font-weight: 600; font-size: 15px; color: var(--bb-text); background: var(--bb-surface); }
+.bb-choice input { width: 20px; height: 20px; margin: 0; accent-color: var(--bb-surface-inverse); }
+.bb-choice:has(input:checked) { background: var(--bb-chip); border-color: var(--bb-text); }
+.bb-choice:focus-within { outline: var(--bb-focus-ring); outline-offset: var(--bb-focus-offset); }

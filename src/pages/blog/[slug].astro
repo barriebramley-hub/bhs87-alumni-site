@@ -6,6 +6,7 @@ import ImageBlock from '../../components/ImageBlock.astro';
 import Prose from '../../components/Prose.astro';
 import Chip from '../../components/Chip.astro';
 import PostNav from '../../components/PostNav.astro';
+import ReunionIntentForm from '../../components/ReunionIntentForm.astro';
 import { getPosts, CATEGORIES, catSlug } from '../../lib/posts';
 
 export async function getStaticPaths() {
@@ -38,6 +39,7 @@ const next = newer ? { href: newer.href, title: newer.title } : back;
         <ImageBlock src={post.hero} alt={post.title} ratio="16 / 9" fallbackLabel={post.category} />
       </div>
       <Prose><Content /></Prose>
+      {post.slug === 'reunion-2027' && <ReunionIntentForm />}
       {post.podcastUrl && (
         <p style="margin-top:32px"><a class="bb-cta" href={post.podcastUrl} target="_blank" rel="noopener">Listen on {post.podcastHost ?? 'the host’s site'} ↗</a></p>
       )}
