@@ -1,6 +1,6 @@
 ---
 title: "Latest Superbru Tournament"
-date: 2026-10-26
+date: 2026-12-08
 category: Happenings
 excerpt: "Never a dull moment, and all the ups and downs that come with competing against fellow learners of the Class of 87."
 author: Barrie Bramley
@@ -16,7 +16,7 @@ There's always a sports tournament happening somewhere in the world, and the Cla
 **United Rugby Championship**
 The latest tournament we're running is for the [United Rugby Championship](https://www.unitedrugby.com). See below for 'how to enter'.
 
-**Round 5 Results**
+**Round 6 Results**
 
 There are 18 rounds (ends in May 2027). Here's the current lay of the land:
 
